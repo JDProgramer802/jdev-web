@@ -74,7 +74,7 @@ export const Footer = () => {
               <div className="flex items-center justify-center w-9 h-9 rounded-lg border border-jdev-blue/30 bg-jdev-blue/5">
                 <span className="text-base font-bold text-jdev-blue font-sora">JD</span>
               </div>
-              <span className="text-xl font-bold tracking-wider text-white font-sora">JDEV</span>
+              <span className="text-xl font-bold tracking-wider text-white font-sora">DeArco Dev</span>
             </div>
             
             <p className="text-xs sm:text-sm text-white/50 leading-relaxed max-w-sm mb-6 font-sans">
@@ -153,7 +153,7 @@ export const Footer = () => {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex flex-col items-center sm:items-start text-center sm:text-left">
             <span className="text-xs text-white/40 font-medium font-sans">
-              © {new Date().getFullYear()} JDEV. Todos los derechos reservados.
+              © {new Date().getFullYear()} DeArco Dev. Todos los derechos reservados.
             </span>
             <span className="text-[10px] text-white/30 font-mono mt-1">
               Desarrollado con amor por Joel David De Arco Serrano.

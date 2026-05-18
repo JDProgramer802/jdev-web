@@ -54,7 +54,7 @@ export const LoadingScreen = ({ onComplete }) => {
           transition={{ delay: 0.3, duration: 0.5 }}
           className="text-3xl font-extrabold tracking-widest text-white uppercase font-sora"
         >
-          JDEV
+          DeArco Dev
         </motion.h1>
         
         {/* Lema de la Empresa */}

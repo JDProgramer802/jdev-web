@@ -63,7 +63,7 @@ export const Navbar = () => {
   };
 
   const phone = import.meta.env.VITE_WHATSAPP_PHONE || '573019075458';
-  const ctaUrl = `https://wa.me/${phone}?text=Hola%20Joel,%20me%20gustar%C3%ADa%20solicitar%20un%20proyecto%20con%20JDEV.`;
+  const ctaUrl = `https://wa.me/${phone}?text=Hola%20Joel,%20me%20gustar%C3%ADa%20solicitar%20un%20proyecto%20con%20DeArco%20Dev.`;
 
   return (
     <nav className={`fixed top-0 left-0 w-full z-40 transition-all duration-300 ${
@@ -85,7 +85,7 @@ export const Navbar = () => {
           </div>
           <div className="flex flex-col">
             <span className="text-lg font-black tracking-wider text-white dark:text-white font-sora">
-              JDEV
+              DeArco Dev
             </span>
             <span className="text-[9px] tracking-[0.18em] uppercase text-blue-400 font-mono">
               Building Digital Future

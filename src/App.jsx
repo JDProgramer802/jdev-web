@@ -33,7 +33,7 @@ function App() {
       {
         "@type": "LocalBusiness",
         "@id": "https://jdev.vercel.app/#organization",
-        "name": "JDEV — Building Digital Future",
+        "name": "DeArco Dev — Building Digital Future",
         "url": "https://jdev.vercel.app/",
         "logo": "https://jdev.vercel.app/joel-profile.png",
         "contactPoint": {
@@ -73,21 +73,21 @@ function App() {
         
         {/* SEO Metadatos Dinámicos */}
         <Helmet>
-          <title>JDEV | Diseño Web, Apps y Automatización en Colombia</title>
+          <title>DeArco Dev | Diseño Web, Apps y Automatización en Colombia</title>
           <meta name="description" content="Empresa de desarrollo web en Colombia. Diseño de páginas web, apps móviles, bots automatizados y CRM personalizados. Joel David De Arco Serrano." />
-          <meta name="keywords" content="diseño web Colombia, desarrollo de apps, bots WhatsApp, CRM personalizado, JDEV, Joel David De Arco Serrano, páginas web Barranquilla, desarrollo web Bogotá" />
+          <meta name="keywords" content="diseño web Colombia, desarrollo de apps, bots WhatsApp, CRM personalizado, DeArco Dev, Joel David De Arco Serrano, páginas web Barranquilla, desarrollo web Bogotá" />
           
           {/* Open Graph / Facebook */}
           <meta property="og:type" content="website" />
           <meta property="og:url" content="https://jdev.vercel.app/" />
-          <meta property="og:title" content="JDEV | Diseño Web, Apps y Automatización en Colombia" />
+          <meta property="og:title" content="DeArco Dev | Diseño Web, Apps y Automatización en Colombia" />
           <meta property="og:description" content="Empresa de desarrollo web liderada por Joel David De Arco Serrano. Creamos sitios veloces, apps nativas iOS/Android, bots inteligentes de WhatsApp y CRMs a medida." />
           <meta property="og:image" content="https://jdev.vercel.app/joel-profile.png" />
 
           {/* Twitter */}
           <meta property="twitter:card" content="summary_large_image" />
           <meta property="twitter:url" content="https://jdev.vercel.app/" />
-          <meta property="twitter:title" content="JDEV | Desarrollo Web & Apps en Colombia" />
+          <meta property="twitter:title" content="DeArco Dev | Desarrollo Web & Apps en Colombia" />
           <meta property="twitter:description" content="Diseño de páginas web, apps móviles, bots WhatsApp y CRM personalizados. Joel David De Arco Serrano." />
           <meta property="twitter:image" content="https://jdev.vercel.app/joel-profile.png" />
 

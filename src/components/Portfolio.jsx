@@ -43,7 +43,7 @@ export const Portfolio = () => {
     {
       name: 'Mariana Rojas',
       role: 'Fundadora de Tienda Bloom',
-      comment: 'El bot de WhatsApp que integró JDEV automatizó el 70% de nuestras consultas iniciales y procesamiento de pedidos. La inversión se recuperó en el primer mes de operaciones debido al ahorro de tiempo y cierres automáticos.',
+      comment: 'El bot de WhatsApp que integró DeArco Dev automatizó el 70% de nuestras consultas iniciales y procesamiento de pedidos. La inversión se recuperó en el primer mes de operaciones debido al ahorro de tiempo y cierres automáticos.',
       stars: 5
     },
     {

@@ -3,7 +3,7 @@ import React, { createContext, useContext, useEffect, useState } from 'react';
 const ThemeContext = createContext();
 
 export const ThemeProvider = ({ children }) => {
-  // Por defecto, iniciamos en 'dark' para JDEV (look oscuro premium)
+  // Por defecto, iniciamos en 'dark' para DeArco Dev (look oscuro premium)
   const [theme, setTheme] = useState(() => {
     const savedTheme = localStorage.getItem('jdev-theme');
     if (savedTheme) {

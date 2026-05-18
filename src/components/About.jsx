@@ -53,7 +53,7 @@ export const About = () => {
 
   const handleEmailContact = () => {
     const email = import.meta.env.VITE_EMAIL || 'joeldaviddearcos@gmail.com';
-    window.location.href = `mailto:${email}?subject=Cotización%20Proyecto%20JDEV&body=Hola%20Joel,%20me%20gustaría%20solicitar%20un%20proyecto.`;
+    window.location.href = `mailto:${email}?subject=Cotización%20Proyecto%20DeArco%20Dev&body=Hola%20Joel,%20me%20gustaría%20solicitar%20un%20proyecto.`;
   };
 
   return (
@@ -119,7 +119,7 @@ export const About = () => {
               <div className="absolute inset-0 rounded-full overflow-hidden border-4 border-jdev-black bg-jdev-dark relative z-10">
                 <img 
                   src="/joel-profile.png" 
-                  alt="Joel David De Arco Serrano - Fundador de JDEV" 
+                  alt="Joel David De Arco Serrano - Fundador de DeArco Dev" 
                   loading="lazy"
                   className="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-500"
                 />

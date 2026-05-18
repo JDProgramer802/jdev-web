@@ -1,7 +1,7 @@
 # ==============================================================================
-# JDEV - ROBOTS.TXT (CONFIGURACIÓN DE SEGURIDAD Y SEO PREMIUM)
+# DEARCO DEV - ROBOTS.TXT (CONFIGURACIÓN DE SEGURIDAD Y SEO PREMIUM)
 # Sitio Web Oficial: https://jdev.vercel.app/
-# Creado por: JDEV Agency
+# Creado por: DeArco Dev Agency
 # ==============================================================================
 
 # ------------------------------------------------------------------------------

@@ -29,7 +29,7 @@
   <!-- Contenedor Squircle recortado sin fondo blanco para ajustarse perfectamente al navegador -->
   <rect x="16" y="16" width="480" height="480" rx="120" fill="url(#bg-grad)" />
 
-  <!-- Grupo con inclinación (skewX) de -10.5 grados para emular exactamente el dinamismo de la marca JDEV -->
+  <!-- Grupo con inclinación (skewX) de -10.5 grados para emular exactamente el dinamismo de la marca DeArco Dev -->
   <g transform="translate(38, 0) skewX(-10.5)" filter="url(#logo-shadow)">
     
     <!-- 1. El isotipo "J" estilizado de color blanco puro -->

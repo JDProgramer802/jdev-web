@@ -33,7 +33,7 @@ export const FloatingWhatsApp = () => {
   }, [isVisible]);
 
   const phone = import.meta.env.VITE_WHATSAPP_PHONE || '573019075458';
-  const message = encodeURIComponent('Hola Joel, vi tu portafolio JDEV y me gustaría cotizar un proyecto digital.');
+  const message = encodeURIComponent('Hola Joel, vi tu portafolio DeArco Dev y me gustaría cotizar un proyecto digital.');
   const whatsappUrl = `https://wa.me/${phone}?text=${message}`;
 
   return (

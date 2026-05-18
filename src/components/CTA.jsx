@@ -6,8 +6,8 @@ export const CTA = () => {
   const phone = import.meta.env.VITE_WHATSAPP_PHONE || '573019075458';
   const email = import.meta.env.VITE_EMAIL || 'joeldaviddearcos@gmail.com';
   
-  const whatsappUrl = `https://wa.me/${phone}?text=Hola%20Joel,%20vi%20tu%20landing%20page%20de%20JDEV%20y%20me%20gustar%C3%ADa%20iniciar%20un%20proyecto%20digital.`;
-  const emailUrl = `mailto:${email}?subject=Cotización%20Proyecto%20JDEV&body=Hola%20Joel,%20me%20gustaría%20solicitar%20un%20proyecto.`;
+  const whatsappUrl = `https://wa.me/${phone}?text=Hola%20Joel,%20vi%20tu%20landing%20page%20de%20DeArco%20Dev%20y%20me%20gustar%C3%ADa%20iniciar%20un%20proyecto%20digital.`;
+  const emailUrl = `mailto:${email}?subject=Cotización%20Proyecto%20DeArco%20Dev&body=Hola%20Joel,%20me%20gustaría%20solicitar%20un%20proyecto.`;
 
   return (
     <section 

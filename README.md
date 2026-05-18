@@ -1,7 +1,7 @@
-# <img src="./public/logo.jpeg" width="38" height="38" valign="middle" style="border-radius: 8px;" /> JDEV — Building Digital Future
+# <img src="./public/logo.jpeg" width="38" height="38" valign="middle" style="border-radius: 8px;" /> DeArco Dev — Building Digital Future
 
 <div align="center">
-  <img src="./public/logo.jpeg" width="140" height="140" alt="JDEV Logo" style="border-radius: 28px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" />
+  <img src="./public/logo.jpeg" width="140" height="140" alt="DeArco Dev Logo" style="border-radius: 28px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" />
   
   <h3>Plataforma Web Corporativa de Alta Gama</h3>
   <p><b>Desarrollo de Software • Diseño Web Premium • Automatización Inteligente • Sistemas CRM</b></p>
@@ -40,11 +40,11 @@
 
 ## <svg viewBox="0 0 24 24" width="22" height="22" stroke="#00B6F0" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 8px;"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Propuesta de Valor
 
-La plataforma digital de **JDEV** es el portal oficial y de máxima autoridad corporativa de la agencia tecnológica liderada por **Joel David De Arco Serrano**. Está diseñada con una estética futurista (Sleek Dark Mode) para captar clientes de alto nivel y cotizar proyectos a medida.
+La plataforma digital de **DeArco Dev** es el portal oficial y de máxima autoridad corporativa de la agencia tecnológica liderada por **Joel David De Arco Serrano**. Está diseñada con una estética futurista (Sleek Dark Mode) para captar clientes de alto nivel y cotizar proyectos a medida.
 
 | Agencia | Fundador | Ubicación | WhatsApp | Correo Oficial |
 | :--- | :--- | :--- | :--- | :--- |
-| **JDEV** | Joel David De Arco Serrano | Colombia | [+57 301 9075458](https://wa.me/573019075458) | [joeldaviddearcos@gmail.com](mailto:joeldaviddearcos@gmail.com) |
+| **DeArco Dev** | Joel David De Arco Serrano | Colombia | [+57 301 9075458](https://wa.me/573019075458) | [joeldaviddearcos@gmail.com](mailto:joeldaviddearcos@gmail.com) |
 
 ---
 
@@ -54,13 +54,13 @@ La plataforma digital de **JDEV** es el portal oficial y de máxima autoridad co
 <summary><b>Hacer clic para contraer/expandir el ecosistema técnico del proyecto</b></summary>
 <br>
 
-El ecosistema del sitio oficial de JDEV utiliza tecnología de última generación para garantizar carga ultrarrápida, escalabilidad modular y animaciones suaves:
+El ecosistema del sitio oficial de DeArco Dev utiliza tecnología de última generación para garantizar carga ultrarrápida, escalabilidad modular y animaciones suaves:
 
-* **React 19 (Core):** Gestión de componentes modular de alta velocidad y optimización en renderizado.
-* **Vite 8 (Builder):** Empaquetado en microsegundos y soporte de Hot Module Replacement nativo.
-* **Tailwind CSS (Estilización):** Clases utilitarias y tokens estéticos optimizados para Dark Mode de lujo.
-* **Framer Motion (Física Dinámica):** Aceleración por GPU para transiciones de UI sofisticadas.
-* **Vectorial Brand Icons (Calidad HD):** Integración de los logotipos oficiales de **JDEV** y **WhatsApp** en formato SVG puro, eliminando pixelación en cualquier tipo de pantalla.
+* React 19 (Core): Gestión de componentes modular de alta velocidad y optimización en renderizado.
+* Vite 8 (Builder): Empaquetado en microsegundos y soporte de Hot Module Replacement nativo.
+* Tailwind CSS (Estilización): Clases utilitarias y tokens estéticos optimizados para Dark Mode de lujo.
+* Framer Motion (Física Dinámica): Aceleración por GPU para transiciones de UI sofisticadas.
+* **Vectorial Brand Icons (Calidad HD):** Integración de los logotipos oficiales de **DeArco Dev** y **WhatsApp** en formato SVG puro, eliminando pixelación en cualquier tipo de pantalla.
 </details>
 
 ---
@@ -143,8 +143,8 @@ Nuestra plataforma oficial muestra **portales en producción real y activa**, co
 ```text
 jdev-web/
 ├── public/                 # Directorio de recursos estáticos del servidor
-│   ├── logo.jpeg           # Logotipo corporativo oficial de JDEV (Imagen JPG)
-│   ├── favicon.svg         # Logotipo oficial vectorizado de JDEV (Favicon ultra-nítido)
+│   ├── logo.jpeg           # Logotipo corporativo oficial de DeArco Dev (Imagen JPG)
+│   ├── favicon.svg         # Logotipo oficial vectorizado de DeArco Dev (Favicon ultra-nítido)
 │   ├── azulanza-screenshot.png # Captura real optimizada del sitio Fundación Azulanza
 │   ├── iesanpc-screenshot.png  # Captura real optimizada del sitio I.E. San Pedro Claver
 │   ├── iemadrelaura-screenshot.png # Captura real optimizada de la I.E. Madre Laura
@@ -271,5 +271,5 @@ A continuación se presenta el estado de desarrollo del sitio oficial de la empr
 ---
 
 <div align="center">
-  <sub>JDEV — Construyendo el Futuro Digital. Derechos Reservados © 2026.</sub>
+  <sub>DeArco Dev — Construyendo el Futuro Digital. Derechos Reservados © 2026.</sub>
 </div>
