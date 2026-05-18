@@ -76,6 +76,7 @@ function App() {
           <title>DeArco Dev | Diseño Web, Apps y Automatización en Colombia</title>
           <meta name="description" content="Empresa de desarrollo web en Colombia. Diseño de páginas web, apps móviles, bots automatizados y CRM personalizados. Joel David De Arco Serrano." />
           <meta name="keywords" content="diseño web Colombia, desarrollo de apps, bots WhatsApp, CRM personalizado, DeArco Dev, Joel David De Arco Serrano, páginas web Barranquilla, desarrollo web Bogotá" />
+          <meta name="google-site-verification" content="soTG_K6QOdo7OtQ8sZikF1AW06krjuFwSseuO45kShc" />
           
           {/* Open Graph / Facebook */}
           <meta property="og:type" content="website" />
