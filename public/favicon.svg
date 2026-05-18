@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Degradado principal del fondo (Azul Índigo a Celeste/Cian) -->
+    <linearGradient id="bg-grad" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#021468" />
+      <stop offset="55%" stop-color="#083BD9" />
+      <stop offset="85%" stop-color="#0088F5" />
+      <stop offset="100%" stop-color="#00C4FF" />
+    </linearGradient>
+
+    <!-- Degradado del Swoosh (Azul Eléctrico a Turquesa Neón) -->
+    <linearGradient id="swoosh-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0055FF" />
+      <stop offset="60%" stop-color="#00B6F0" />
+      <stop offset="100%" stop-color="#00F5FF" />
+    </linearGradient>
+
+    <!-- Sombra suave para dar volumen 3D al Swoosh -->
+    <filter id="swoosh-shadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+
+    <!-- Sombra sutil para el texto e isotipo -->
+    <filter id="logo-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Contenedor Squircle recortado sin fondo blanco para ajustarse perfectamente al navegador -->
+  <rect x="16" y="16" width="480" height="480" rx="120" fill="url(#bg-grad)" />
+
+  <!-- Grupo con inclinación (skewX) de -10.5 grados para emular exactamente el dinamismo de la marca JDEV -->
+  <g transform="translate(38, 0) skewX(-10.5)" filter="url(#logo-shadow)">
+    
+    <!-- 1. El isotipo "J" estilizado de color blanco puro -->
+    <!-- Contiene la forma aerodinámica y la flecha superior característica -->
+    <path d="M 120 180 C 145 185 170 178 190 162 L 184 200 V 305 C 184 338 157 365 120 365 C 95 365 80 348 80 330 H 115 C 115 334 117 336 120 336 C 123 336 126 334 126 330 V 200 H 184 L 180 180 Z" fill="#FFFFFF" />
+
+    <!-- 2. El texto "DEV" en negrita e integrado de forma limpia -->
+    <!-- D -->
+    <path d="M 210 200 H 240 C 262 200 274 212 274 230 C 274 248 262 260 240 260 H 210 V 200 Z M 228 245 H 240 C 250 245 254 240 254 230 C 254 220 250 215 240 215 H 228 V 245 Z" fill="#FFFFFF" />
+
+    <!-- E -->
+    <path d="M 292 200 H 327 V 215 H 310 V 224 H 325 V 237 H 310 V 245 H 327 V 260 H 292 V 200 Z" fill="#FFFFFF" />
+
+    <!-- V -->
+    <path d="M 342 200 H 360 L 373 248 L 386 200 H 404 L 383 260 H 363 L 342 200 Z" fill="#FFFFFF" />
+
+    <!-- 3. La onda / curva dinámica (Swoosh) que vuela por debajo con sombra 3D de profundidad -->
+    <path filter="url(#swoosh-shadow)" 
+          d="M 98 348 C 138 362 245 355 368 280 C 308 305 200 320 98 348 Z" 
+          fill="url(#swoosh-grad)" />
+
+  </g>
+</svg>

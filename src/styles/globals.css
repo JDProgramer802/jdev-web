@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    @apply transition-colors duration-300;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Sora', sans-serif;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* Mantener el cursor nativo de sistema para una experiencia profesional y familiar */
+  @media (min-width: 1024px) {
+    .custom-cursor-active,
+    .custom-cursor-active * {
+      cursor: auto;
+    }
+  }
+}
+
+@layer components {
+  /* Efecto Glassmorphism */
+  .glass-card {
+    @apply bg-black/75 backdrop-blur-2xl border border-white/10 dark:border-white/10;
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.7);
+  }
+  
+  .glass-card-hover {
+    @apply transition-all duration-500 hover:border-jdev-blue/50 hover:bg-[#070709]/95 hover:shadow-[0_0_40px_rgba(26,110,255,0.25)];
+  }
+
+  .glass-nav {
+    @apply backdrop-blur-xl bg-black/80 border-b border-white/10;
+  }
+
+  /* Botones Magnéticos */
+  .btn-magnetic {
+    @apply relative overflow-hidden transition-all duration-500 transform active:scale-95;
+  }
+
+  /* Brillo Neón Azul */
+  .glow-blue {
+    box-shadow: 0 0 25px rgba(26, 110, 255, 0.45);
+  }
+  
+  .glow-blue-hover:hover {
+    box-shadow: 0 0 35px rgba(26, 110, 255, 0.65);
+  }
+
+  .text-glow-blue {
+    text-shadow: 0 0 15px rgba(26, 110, 255, 0.75);
+  }
+
+  /* Cápsula de neón interactiva para tags */
+  .neon-badge {
+    @apply px-3 py-1 rounded-full text-xs font-mono bg-jdev-blue/10 text-blue-200 border border-jdev-blue/20 hover:border-jdev-blue/50 hover:bg-jdev-blue/20 hover:shadow-[0_0_15px_rgba(26,110,255,0.3)] transition-all duration-300 select-none;
+  }
+
+  /* Cuadrícula de Puntos Animada (Dot Grid) */
+  .dot-grid {
+    background-image: radial-gradient(rgba(26, 110, 255, 0.15) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  
+  .dot-grid-light {
+    background-image: radial-gradient(rgba(26, 110, 255, 0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* Animación del cursor Typewriter */
+  .typewriter-cursor::after {
+    content: '|';
+    @apply animate-pulse text-blue-500 ml-1 font-bold;
+  }
+}
+
+/* Scrollbar Personalizado */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+
+.light ::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a6eff;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0a2aff;
+}
+
+/* Efectos de luces flotantes en el fondo (Blobs) */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-20px) scale(1.1);
+  }
+}
+
+@keyframes float-reverse {
+  0%, 100% {
+    transform: translateY(0px) scale(1.1);
+  }
+  50% {
+    transform: translateY(20px) scale(0.95);
+  }
+}
+
+.animate-float-1 {
+  animation: float-slow 12s ease-in-out infinite;
+}
+
+.animate-float-2 {
+  animation: float-reverse 15s ease-in-out infinite;
+}
+
+/* Clases de utilidad para centrado y flex */
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+/* Card 3D Tilt Wrapper */
+.tilt-card-wrapper {
+  perspective: 1000px;
+}
+
+/* Evitar borrosidad de texto en transformaciones 3D/Hover */
+.no-blur-text {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  backface-visibility: hidden;
+  transform: translate3d(0, 0, 0);
+}
+
+.tilt-card-inner {
+  transition: transform 0.1s ease-out;
+  transform-style: preserve-3d;
+}
+
+/* Clases para Custom Cursor Optimizado en GPU - Luz Ambiental Spotlight */
+.cursor-ring-style {
+  @apply transition-all duration-500 ease-out;
+  filter: blur(40px);
+}
+
+.cursor-ring-style.cursor-hovered {
+  width: 160px !important;
+  height: 160px !important;
+  background: radial-gradient(circle, rgba(26, 110, 255, 0.28) 0%, transparent 80%) !important;
+  filter: blur(30px) !important;
+}
+
+.cursor-ring-style.cursor-clicked {
+  width: 90px !important;
+  height: 90px !important;
+  background: radial-gradient(circle, rgba(26, 110, 255, 0.4) 0%, transparent 70%) !important;
+  filter: blur(20px) !important;
+}
