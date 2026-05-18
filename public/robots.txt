@@ -1,4 +1,58 @@
+# ==============================================================================
+# JDEV - ROBOTS.TXT (CONFIGURACIÓN DE SEGURIDAD Y SEO PREMIUM)
+# Sitio Web Oficial: https://jdev.vercel.app/
+# Creado por: JDEV Agency
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. PERMISOS GENERALES PARA BUSCADORES OFICIALES (INDEXACIÓN COMPLETA)
+# ------------------------------------------------------------------------------
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Slurp
+User-agent: Yandex
+User-agent: Baiduspider
+Allow: /
+Allow: /favicon.svg
+Allow: /logo.jpeg
+Allow: /azulanza-screenshot.png
+Allow: /iesanpc-screenshot.png
+Allow: /iemadrelaura-screenshot.png
+Disallow: /private/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /dist/
+
+# ------------------------------------------------------------------------------
+# 2. BLOQUEO DE BOTS DE INTELIGENCIA ARTIFICIAL Y WEB SCRAPERS (PROTECCIÓN DE IP)
+# ------------------------------------------------------------------------------
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: FacebookBot
+User-agent: Applebot
+User-agent: Omgilibot
+User-agent: Diffbot
+User-agent: ByteSpider
+User-agent: Amazonbot
+Disallow: /
+
+# ------------------------------------------------------------------------------
+# 3. DIRECTIVAS GLOBALES PARA EL RESTO DE RASTREADORES
+# ------------------------------------------------------------------------------
 User-agent: *
 Allow: /
+Disallow: /private/
+Disallow: /admin/
+Disallow: /api/
 
+# ------------------------------------------------------------------------------
+# 4. MAPA DEL SITIO (SITEMAP)
+# ------------------------------------------------------------------------------
 Sitemap: https://jdev.vercel.app/sitemap.xml
